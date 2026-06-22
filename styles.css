@@ -1,0 +1,130 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
+body,
+html,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+nav {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+nav a,
+.link-button {
+  text-decoration: none;
+  color: #1f2937;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.badge {
+  display: inline-flex;
+  padding: 0.25rem 0.5rem;
+  background: #fde68a;
+  border-radius: 999px;
+  color: #92400e;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.card,
+.auth-card,
+.order-card {
+  padding: 1rem;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+}
+.card img {
+  width: 100%;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  height: 170px;
+}
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+}
+button.primary {
+  width: 100%;
+}
+input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.25rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+}
+label {
+  display: block;
+  margin-top: 0.75rem;
+}
+.message {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #ecfdf5;
+  border: 1px solid #10b981;
+  border-radius: 0.75rem;
+  color: #065f46;
+}
+.cart-row,
+.order-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+.cart-total {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+}
+.order-card {
+  margin-bottom: 1rem;
+}
+.order-head span {
+  font-weight: 600;
+}
